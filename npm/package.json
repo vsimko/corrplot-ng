@@ -26,8 +26,8 @@
     "pack:vue": "npm pack --dry-run --workspace=@corrplot-ng/vue"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "vite": "8.3.8"
+    "@changesets/cli": "3.1.0",
+    "vite": "8.4.1"
   },
   "engines": {
     "node": "^22 || ^24 || ^26",
