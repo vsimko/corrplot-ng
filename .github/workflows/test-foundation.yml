@@ -72,7 +72,7 @@ jobs:
       - name: Test repository root policy checker
         run: python -m unittest discover -s tools/repository/tests -p 'test_*.py' -v
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 24
       - name: Validate local development command syntax
@@ -117,7 +117,7 @@ jobs:
       - name: Check out corrplot-ng
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Set up R
-        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
         with:
           use-public-rspm: true
       - name: Download pinned legacy corrplot source
@@ -128,7 +128,7 @@ jobs:
       - name: Install pinned legacy corrplot
         run: R CMD INSTALL /tmp/corrplot-legacy.tar.gz
       - name: Install JSON bridge dependency
-        uses: r-lib/actions/setup-r-dependencies@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        uses: r-lib/actions/setup-r-dependencies@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
         with:
           packages: any::jsonlite
       - name: Verify R scene contract consumer
