@@ -57,11 +57,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Set up R
-        uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
         with:
           use-public-rspm: true
       - name: Set up R dependencies
-        uses: r-lib/actions/setup-r-dependencies@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        uses: r-lib/actions/setup-r-dependencies@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
         with:
           working-directory: r/corrplotng
           needs: check
@@ -70,7 +70,7 @@ jobs:
       - name: Prepare the self-contained R source package
         run: Rscript r/corrplotng/tools/prepare-rust-package.R
       - name: Install cargo-deny
-        uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39
+        uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c
         with:
           tool: cargo-deny
       - name: Audit production R package Rust dependency licenses
